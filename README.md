@@ -71,3 +71,4 @@ Yes. Naming templates are imported during the settings wizard and appear unchang
 Sgo Mistika Workflows is a product of SGO. Mistika is a trademark of SGO. Windows is a trademark of Microsoft Corporation. Other product names and codecs mentioned are trademarks of their respective owners.
 
 <!-- m:3ee025b616 -->
+
